@@ -32,3 +32,5 @@ KV版，需要先创建 KV命名空间，然后在workers里绑定KV命名空间
 更新ipv4解析：curl -4 -H "name:FE935D9D-9C35-4A8D-B864-097F0E5AC04C" https://[workers url]/
 
 更新ipv6解析：curl -6 -H "name:FE935D9D-9C35-4A8D-B864-097F0E5AC04C" https://[workers url]/
+
+curl -4 -H "name:10589e50-0069-458b-a662-e99646f7df13" 
